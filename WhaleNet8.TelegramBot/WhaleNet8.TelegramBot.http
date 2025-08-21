@@ -1,0 +1,6 @@
+@WhaleNet8.TelegramBot_HostAddress = http://localhost:5052
+
+GET {{WhaleNet8.TelegramBot_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
